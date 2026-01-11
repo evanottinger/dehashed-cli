@@ -11,4 +11,4 @@ platformdirs==4.3.6 ; python_version >= '3.8'
 pyrate-limiter==2.10.0 ; python_version >= '3.7' and python_version < '4.0'
 requests==2.32.3 ; python_version >= '3.8'
 requests-ratelimiter==0.7.0
-urllib3==2.2.3 ; python_version >= '3.8'
+urllib3==2.6.3 ; python_version >= '3.8'
